@@ -16,3 +16,10 @@ make
 ./baselayer
 ./baselayer --test
 </pre>
+
+# coding in the age of AI
+
+There is a huge value in writing programs by hand - if one has the time.
+
+Eventually, a difference in speed or quantity can become a difference in kind.
+
